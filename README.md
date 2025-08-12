@@ -1,13 +1,44 @@
-# React + Vite
+# 💼 Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal developer portfolio — built with **React** and **Tailwind CSS**, this site showcases my projects, skills, and background as a front-end and full-stack developer.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- ⚛️ React
+- 💨 Tailwind CSS
+- 🛠 Vite
+- 🔗 React Router DOM
+- 🌐 Deployed on Vercel (coming soon)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# faraz-codes
+---
+
+## 🧠 Features
+
+- Responsive, modern UI
+- Fully client-side routing
+- Clean page transitions and layout
+- Easy to extend (add new sections or projects)
+- Mobile-ready
+
+---
+
+## 📸 Preview
+
+Coming soon — stay tuned!
+
+---
+
+## 📬 Contact Me
+
+Feel free to reach out if you're interested in collaborating or just want to connect!
+
+- Email: [farazbhatti5665@gmail.com]
+- GitHub: [https://github.com/faraz5665]
+
+---
+
+## 📝 License
+
+This project is open source and free to use — feel free to fork and customize for your own portfolio.
